@@ -1,0 +1,142 @@
+body{
+    background-color: black;
+}
+
+h1{
+    font-style: italic;
+    font-size: 90px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color: white;
+    border-radius: 6px;
+}
+
+p{
+    font-size: 18px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-align: center;
+}
+
+.contenedordad{
+    display: flex;
+    align-items: center;
+}
+
+.contenedor{
+    display: flex;
+    justify-content: right;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 120px;
+}
+
+#d{
+    background-color: white;
+    border-radius: 6px;
+    width: 500px;
+    height: 90px;
+    margin-left: 260px;
+    vertical-align: top;
+    display: inline-block;
+    padding: 10px 15px;
+}
+
+#g{
+    background-color: white;
+    border-radius: 6px;
+    width: 500px;
+    height: 160px;
+    margin-left: 260px;
+    vertical-align: top;
+    display: inline-block;
+    padding: 12px 15px;
+}
+
+#j{
+    background-color: white;
+    border-radius: 6px;
+    width: 500px;
+    height: 140px;
+    margin-left: 260px;
+    vertical-align: top;
+    display: inline-block;
+    padding: 9px 15px;
+}
+
+#m{
+    display: flex;
+    justify-content: right;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 130px;
+}
+
+/**/
+
+.contenedor1{
+    display: flex;
+    justify-content: right;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 260px;
+    justify-content: left;
+}
+
+.contenedor2{
+    text-align: center;
+}
+
+#f{
+    background-color: white;
+    border-radius: 6px;
+    width: 500px;
+    height: 150px;
+    margin-left: 140px;
+    vertical-align: top;
+    display: inline-block;
+    padding: 15px 15px;
+    justify-content: right;
+}
+
+#h{
+    background-color: white;
+    border-radius: 6px;
+    width: 500px;
+    height: 190px;
+    margin-left: 140px;
+    vertical-align: top;
+    display: inline-block;
+    padding: 15px 30px;
+    justify-content: right;
+}
+
+/**/
+
+#p{
+    background-color: white;
+    border-radius: 6px;
+    width: 500px;
+    height: 110px;
+    padding: 9px 15px;
+    margin-left: 480px;
+}
+
+/**/
+
+ul{
+    text-align: center;
+}
+
+.nav li a {
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    color: black;
+}
+

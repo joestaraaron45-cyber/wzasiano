@@ -1,0 +1,38 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Factorial de un número</title>
+</head>
+<body>
+
+    <h1>Tramposo, te dije que no le des toma tu castigo</h1>
+
+<button onclick="contar()">Dale aqui para agregar 1 mas</button>
+<button onclick="tramposo()">Dale aqui para volver y perdonarte</button>
+
+<p id="mensaje">0</p>
+<p id="premio"></p>
+
+<script>
+  let puntos = 0;
+
+  function tramposo() {
+  window.location.href = "miedo.html";
+    }
+
+  function contar() {
+    puntos++;
+    document.getElementById("mensaje").textContent = puntos;
+
+    if (puntos >= 1) {
+      document.getElementById("premio").textContent = "Hiciste trampa bueno sigue presionado a los 1millon te perdono ";
+    }
+
+    if (puntos >= 1000000) {
+      document.getElementById("premio").textContent = "carajo que tiempo libre busca chamba ";
+    }
+  }
+</script>
+
+</body>
+</html>

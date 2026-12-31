@@ -1,0 +1,103 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Factorial de un número</title>
+    <link rel="stylesheet" href="ejercicio2.css">
+</head>
+<body>
+
+    <h1>Bienvenido a Presion el Boton</h1>
+    <h3>Tu objetivo es darle a ese Boton y llegar a los 10mil Puntos para una gran recompensa</h3>
+    <p class="pi">Pero sin usar el boton de poder que seguro no tengo que explciar que hace, no lo presiones como unica regla es llegar a los 10mil sin usar el boton de poder no lo uses</p>
+
+<div id="centro">
+
+    <button onclick="contar()">Dale aqui para agregar 1 mas</button>
+    <button onclick="tramposo()">Más poder</button>
+    <button class="pe" onclick="mejorar()">Menos poder</button>
+
+</div>
+
+<div id="centro2">
+
+<p id="mensaje">0</p>
+<p id="premio"></p>
+
+</div>
+
+<script>
+  let puntos = 0;
+  let poder = 1;
+
+function tramposo() {
+  window.location.href = "tramposo.html";
+    }
+
+function mejorar() {
+    poder++;
+    }
+
+  function contar() {
+    puntos += poder;
+    document.getElementById("mensaje").textContent = puntos;
+
+    if (puntos >= 1) {
+      document.getElementById("premio").textContent = "Le diste sigue asi";
+    }
+
+    if (puntos >= 5) {
+      document.getElementById("premio").textContent = "Falta poco sigue asi o no?";
+    }
+
+    if (puntos >= 10) {
+      document.getElementById("premio").textContent = "Ganaste";
+    }
+
+    if (puntos >= 11) {
+      document.getElementById("premio").textContent = "Mentira, sigue";
+    }
+
+    if (puntos >= 20) {
+        document.getElementById("premio").textContent = "Sigues dandole?"
+    }
+
+    if (puntos >= 25) {
+        document.getElementById("premio").textContent = "Tienes mucho tiempo libre"
+    }
+
+    if (puntos >= 30) {
+        document.getElementById("premio").textContent = "Y como te va?"
+    }
+
+    if (puntos >= 50) {
+        document.getElementById("premio").textContent = "Si llegas a los 250 te digo lo que hay en el final"
+    }
+
+    if (puntos >= 100) {
+        document.getElementById("premio").textContent = "Sigue"
+    }
+
+    if (puntos >= 250) {
+        document.getElementById("premio").textContent = "Llegaste, disculpame pero debes llegar a los 500 para eso dale lo mas rapido que puedas"
+    }
+
+    if (puntos >= 251) {
+        document.getElementById("premio").textContent = "A la derecha del boton del poder esta el verdadero power up dale si lees esto claro"
+    }
+
+    if (puntos >= 252) {
+        document.getElementById("premio").textContent = "Sigue amigo tu puedes vamos a si buscate un trabajo tienes mucho tiempo libre como para llegar hasta aca"
+    }
+
+    if (puntos >= 500) {
+        document.getElementById("premio").textContent = "Llegaste valla, trabajo no tienes de seguro pero vamos aprovechaste tu tiempo jugando esto y lo agradezco si llegas a los 10mil solo te dice que trabajes, realmente hazlo y igual llega a los 10mil no sabes que te vas a encontrar ni sabes que lo digo es verdad"
+    }
+
+    if (puntos >= 10000) {
+        document.getElementById("premio").textContent = "Perdiste nose 30 minutos o menos de tu vida llegando hasta aca donde simplemente le hubieras dado control + shift + i para ver lo que hay eres increible amigo el trabajo toca tu puerta ABRELE"
+    }
+  }
+</script>
+
+</body>
+</html>
